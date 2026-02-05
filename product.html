@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products</title>
+  <link rel="stylesheet" href="products.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <h2>Products</h2>
+    <button onclick="window.location.href='dashboard.html'" class="btn-back">⬅ Back to Dashboard</button>
+  </header>
+
+  <main class="container">
+    <!-- Add Product Form -->
+    <section class="add-product">
+      <h3 id="formTitle">Add New Product</h3>
+      <form id="productForm">
+        <input type="text" id="name" placeholder="Product Name" required>
+        <input type="number" id="price" placeholder="Price" required>
+        <input type="number" id="stock" placeholder="Stock" required>
+        
+        <!-- File upload -->
+        <input type="file" id="imageFile" accept="image/*" required>
+        
+        <button type="submit" id="submitBtn">Add Product</button>
+      </form>
+    </section>
+
+    <!-- Product List -->
+    <section class="product-list">
+      <h3>All Products</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Price (₹)</th>
+            <th>Stock</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="productTable">
+          <!-- Products will be shown here -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="products.js"></script>
+</body>
+</html>
